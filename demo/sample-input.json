@@ -1,0 +1,15 @@
+{
+  "model": { "display_name": "Opus 4.8" },
+  "workspace": {
+    "current_dir": "/Users/you/projects/my-project",
+    "project_dir": "/Users/you/projects/my-project"
+  },
+  "context_window": {
+    "total_input_tokens": 117900,
+    "context_window_size": 200000,
+    "used_percentage": 59
+  },
+  "cost": { "total_duration_ms": 136000 },
+  "effort": { "level": "max" },
+  "session_name": "ask about today"
+}
