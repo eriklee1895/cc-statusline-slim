@@ -1,6 +1,16 @@
 # cc-statusline-slim
 
+[![shellcheck](https://github.com/eriklee1895/cc-statusline-slim/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/eriklee1895/cc-statusline-slim/actions/workflows/shellcheck.yml)
+[![release](https://img.shields.io/github/v/release/eriklee1895/cc-statusline-slim)](https://github.com/eriklee1895/cc-statusline-slim/releases/latest)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A slim, zero-dependency two-line status line for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) — just the high-frequency essentials: model, context usage, tokens, git branch, worktree, and more, at a glance.
+
+Install in one line:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/eriklee1895/cc-statusline-slim/main/statusline.sh -o ~/.claude/statusline.sh && chmod +x ~/.claude/statusline.sh
+```
 
 ![cc-statusline-slim in action](demo/screenshot.png)
 
