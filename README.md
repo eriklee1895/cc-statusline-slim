@@ -1,6 +1,6 @@
 # cc-statusline-slim
 
-[![shellcheck](https://github.com/eriklee1895/cc-statusline-slim/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/eriklee1895/cc-statusline-slim/actions/workflows/shellcheck.yml)
+[![shellcheck](https://github.com/eriklee1895/cc-statusline-slim/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/eriklee1895/cc-statusline-slim/actions/workflows/shellcheck.yml)
 [![release](https://img.shields.io/github/v/release/eriklee1895/cc-statusline-slim)](https://github.com/eriklee1895/cc-statusline-slim/releases/latest)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
