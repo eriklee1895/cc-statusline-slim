@@ -1,6 +1,8 @@
-# claude-statusline
+# cc-statusline-slim
 
-A pretty, zero-dependency two-line status line for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) — model, context usage, tokens, git branch, worktree, and more, at a glance.
+A slim, zero-dependency two-line status line for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) — just the high-frequency essentials: model, context usage, tokens, git branch, worktree, and more, at a glance.
+
+![cc-statusline-slim in action](demo/screenshot.png)
 
 ```
 Opus 4.8 ⚡max | 🏷️ ask about today | 📁 my-project | 🌿 main
@@ -17,7 +19,7 @@ Every badge auto-hides when its field is absent, so the line stays clean in a pl
 1. Copy the script into your Claude Code config dir and make it executable:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/<you>/claude-statusline/main/statusline.sh \
+   curl -fsSL https://raw.githubusercontent.com/eriklee1895/cc-statusline-slim/main/statusline.sh \
      -o ~/.claude/statusline.sh
    chmod +x ~/.claude/statusline.sh
    ```
@@ -64,6 +66,8 @@ The context bar changes color with usage: **green** &lt;70%, **yellow** 70–89%
 The script just reads a JSON object on stdin and prints two lines, so you can preview it anywhere:
 
 ```bash
+./demo/preview.sh            # uses demo/sample-input.json
+# …or pipe your own JSON:
 cat demo/sample-input.json | ./statusline.sh
 ```
 
@@ -77,6 +81,10 @@ It's a single readable bash file — open [statusline.sh](statusline.sh) and adj
 - **Bar width** — `BAR_WIDTH=12`.
 - **Bar thresholds** — the `-ge 90` / `-ge 70` checks.
 - **Badges / order** — the two `printf` lines at the bottom.
+
+## Reference
+
+- [Claude Code — Status line](https://code.claude.com/docs/en/statusline) — official docs on the status-line JSON schema and configuration.
 
 ## License
 
